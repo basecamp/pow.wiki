@@ -24,3 +24,14 @@ Add this:
 
     require File.dirname(__FILE__) + '/config/environment'
     run ActionController::Dispatcher.new
+
+### How do I install from source?
+
+First clone the git repository:
+
+    $ git clone https://github.com/37signals/pow.git
+
+Install via [npm](http://npmjs.org/) (you'll need version 1.0 or higher):
+
+    $ cd pow
+    $ npm install --global
