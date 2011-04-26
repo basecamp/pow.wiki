@@ -1,4 +1,3 @@
-
 ## Uninstalled Ports
    http://guide.macports.org/chunked/installing.macports.uninstalling.html
 
@@ -18,8 +17,10 @@
     scons sample=shell
 
 ## Install node
-    I was was going to get the sources and compile, and then thought brew...
+I was was going to get the sources and compile, and then thought brew...
+   
     brew install node
+
 ## Install redis
     curl -O http://redis.googlecode.com/files/redis-2.2.4.tar.gz
     tar xzf redis-2.2.4.tar.gz
