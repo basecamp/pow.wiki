@@ -19,6 +19,10 @@ Verify the resolver is registered with `scutil --dns`.
 
 If you set `export POW_DOMAINS=dev,local` in your `~/.powconfig`, you'll need to rerun the installer to recreate the necessary resolver files.
 
-## RVM
-
 ## Bundler
+
+    LoadError: no such file to load -- bundler/setup
+
+Is usually means that the wrong version of ruby is being used. See the RVM troubleshooting section.
+
+## RVM
