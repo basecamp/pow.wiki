@@ -13,3 +13,10 @@ Only OSX 10.6+ is officially supported.
 However there are some attempts to get Pow running on Linux. The dns resolver and firewall rules are specific features of OSX. But the core server only depends on node. With the combination of `dnsmasq` and some `iptable` rules you might be able to get it up and running.
 
 Related issues: [#101](https://github.com/37signals/pow/issues/101), [#118](https://github.com/37signals/pow/issues/118)
+
+### How can I run a Rails 2.3.x app without a config.ru?
+
+Add this:
+
+    require File.dirname(__FILE__) + '/config/environment'
+    run ActionController::Dispatcher.new
