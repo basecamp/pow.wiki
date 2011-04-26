@@ -5,3 +5,11 @@ No. But we hope to support it in the future.
 JRuby's `select` is buggy. Theres an [open ticket](http://jira.codehaus.org/browse/JRUBY-5708) on their issue tracker.
 
 The issue was original reported on [#14](https://github.com/37signals/pow/issues/14).
+
+### Is Linux supported?
+
+Only OSX 10.6+ is officially supported.
+
+However there are some attempts to get Pow running on Linux. The dns resolver and firewall rules are specific features of OSX. But the core server only depends on node. With the combination of `dnsmasq` and some `iptable` rules you might be able to get it up and running.
+
+Related issues: [#101](https://github.com/37signals/pow/issues/101), [#118](https://github.com/37signals/pow/issues/118)
