@@ -1,3 +1,14 @@
+## Installation
+
+### Bad CPU type in executable error
+
+    *** Installing Pow...
+    *** Installing local configuration files...
+    /Users/<user>/Library/Application Support/Pow/Current/bin/pow:5:in `exec': Bad CPU type in executable - /Users/<user>/Library/Application Support/Pow/Versions/0.2.2/bin/node (Errno::E086)
+        from /Users/<user>/Library/Application Support/Pow/Current/bin/pow:5
+
+The installer includes a node binary only for 64-bit machines. You'll need to install Pow from source.
+
 ## DNS
 
 Verify the resolver is registered with `scutil --dns`.
