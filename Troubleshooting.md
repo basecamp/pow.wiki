@@ -37,3 +37,13 @@ If you set `export POW_DOMAINS=dev,local` in your `~/.powconfig`, you'll need to
 Is usually means that the wrong version of ruby is being used. See the RVM troubleshooting section.
 
 ## RVM
+
+
+## Application Errors
+
+Try using a different Rack server to see if the issue is isolated to Pow.
+
+    cd path/to/your/app
+    rackup -p 3000
+
+Verify that `rackup` boots and is accessible over `localhost:3000`.
