@@ -32,6 +32,15 @@ If you set `export POW_DOMAINS=dev,local` in your `~/.powconfig`, you'll need to
 
 ## Bundler
 
+    SystemExit: exit
+      ../lib/bundler/setup.rb:10:in `exit'
+      ../lib/bundler/setup.rb:10
+      ../rubygems/custom_require:58:in `gem_original_require'
+      ../rubygems/custom_require:58:in `require'
+      config.ru:2
+
+Bundler errors will cause you app to exit with a useless backtrace. Run `bundle check` and `ruby config/environment.rb` to get the full trace.
+
     LoadError: no such file to load -- bundler/setup
 
 Is usually means that the wrong version of ruby is being used. See the RVM troubleshooting section.
