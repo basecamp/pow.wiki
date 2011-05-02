@@ -47,6 +47,7 @@ Is usually means that the wrong version of ruby is being used. See the RVM troub
 
 ## RVM
 
+Create a `.rvmrc` at your project root. See [rvmrc docs](http://beginrescueend.com/workflow/rvmrc/).
 
 ## Application Errors
 
