@@ -30,6 +30,10 @@ Verify the resolver is registered with `scutil --dns`.
 
 If you set `export POW_DOMAINS=dev,local` in your `~/.powconfig`, you'll need to rerun the installer to recreate the necessary resolver files.
 
+### Can't access hosts while offline
+
+Create an [Ad-Hoc Wifi Network](http://docs.info.apple.com/article.html?path=Mac/10.5/en/8339.html).
+
 ## Bundler
 
     SystemExit: exit
@@ -57,3 +61,4 @@ Try using a different Rack server to see if the issue is isolated to Pow.
     rackup -p 3000
 
 Verify that `rackup` boots and is accessible over `localhost:3000`.
+
