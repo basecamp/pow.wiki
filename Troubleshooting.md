@@ -49,6 +49,18 @@ Bundler errors will cause you app to exit with a useless backtrace. Run `bundle 
 
 Is usually means that the wrong version of ruby is being used. See the RVM troubleshooting section.
 
+## Bundle exec
+
+      Pow can’t start your application.
+      .../project1 raised an exception during boot.
+      Gem::LoadError: You have already activated ..., but your Gemfile requires .... Consider using bundle exec.
+
+Your config.ru should start with something like...
+
+      require 'rubygems'
+      require 'bundler'
+      Bundler.setup
+
 ## RVM
 
 Create a `.rvmrc` at your project root. See [rvmrc docs](http://beginrescueend.com/workflow/rvmrc/).
