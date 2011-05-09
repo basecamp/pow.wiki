@@ -17,6 +17,7 @@
     scons sample=shell
 
 You can also do this through brew
+
     brew install v8
 
 ## Install node
