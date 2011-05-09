@@ -16,6 +16,9 @@
     svn update
     scons sample=shell
 
+You can also do this through brew
+    brew install v8
+
 ## Install node
 I was was going to get the sources and compile, and then thought brew...
    
