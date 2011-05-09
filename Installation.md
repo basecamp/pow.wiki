@@ -1,103 +1,52 @@
-## Uninstalled Ports
-   http://guide.macports.org/chunked/installing.macports.uninstalling.html
+## Installing from official packages (recommended)
 
-## Install Homebrew
-   https://github.com/mxcl/homebrew/wiki/installation
+The recommended way to install Pow is from the official release packages. Open a terminal and run this command:
 
-## Install V8
-    brew install scons
-    mkdir ~/javascript
-    cd ~/javascript
-    svn checkout http://v8.googlecode.com/svn/trunk/ v8
-    cd ~/javascript/v8
-    scons sample=shell
-    sudo ln -s ~/javascript/v8/shell /usr/local/bin/v8
-    cd ~/javascript/v8
-    svn update
-    scons sample=shell
+    $ curl get.pow.cx | sh
 
-You can also do this through brew
+The [installation script](http://get.pow.cx/) downloads the latest release of Pow, unpacks it into `~/Library/Application Support/Pow`, generates and installs local and system configuration files, and boots the server.
 
-    brew install v8
+## Installing from source
 
-## Install node
-I was was going to get the sources and compile, and then thought brew...
-   
-    brew install node
+You can also install Pow from source, but it's a more complicated process. This is a good option if you want to contribute to Pow. It's also suitable for anyone averse to running shell scripts from the internet.
 
-## Install redis
-    curl -O http://redis.googlecode.com/files/redis-2.2.4.tar.gz
-    tar xzf redis-2.2.4.tar.gz
-    cd redis-2.2.4
-    make
-    sudo cp src/redis-server /usr/local/bin
-    sudo cp src/redis-cli /usr/local/bin
-## Install npm
-    git clone git://github.com/isaacs/npm.git
-    cd npm
-    sudo make install
-    # node cli.js install -g -f
-    # /usr/local/bin/npm -> /usr/local/lib/node_modules/npm/bin/npm.js
-    # npm@1.0.1rc6 /usr/local/lib/node_modules/npm
+### 1. Install Node.js 0.4.x
 
-## Uninstall RVM and Install new as update is broken
-    mv .rvm{,.1}
-    bash < <(curl -B http://rvm.beginrescueend.com/install/rvm)
-    rvm --version
-    # rvm 1.5.3
-    rvm install 1.9.2
-    rvm --default 1.9.2
-    which ruby
-    gem install rails3
-    gem install sinatra
-    gem install sqlite3
-    gem install json
-    gem install redis
-    gem install nokogiri
+You'll need [Node.js](http://nodejs.org/) 0.4.x to run Pow. A good way to install Node on OS X is via the [Homebrew](http://mxcl.github.com/homebrew/) package manager. With Homebrew, just run:
 
-## Install Pow
-    curl get.pow.cx/uninstall.sh > pow.sh
-    edit pow.sh and comment out these 2 lines
-    # launchctl unload "$HOME/Library/LaunchAgents/cx.pow.powd.plist" 
-    # launchctl load "$HOME/Library/LaunchAgents/cx.pow.powd.plist" 
-    ./pow.sh
+    $ brew install node
 
-## Git clone resque
-    cd Workspaces
-    git clone https://github.com/defunkt/resque.git
-    cd resque
-    edit .rvmrc
-    rvm 1.9.2
-    bundle install
-    cd .pow
-    ln -s /Users/kramerica/Workspaces/resque
-    cd resque
-    vi .rvmrc
-    rvm 1.9.2
-    cd ~/.pow/resque
-    reply 'y' to trust
-    bundle install
+You can also check out the [Node source](https://github.com/joyent/node) and install it yourself.
 
-## Check DNS
-    edit /etc/resolver/dev ==> add newline after last entry
-    scutil --dns
-        resolver #9
-            domain : dev
-            nameserver[0] : 127.0.0.1
-            port    : 20560
+### 2. Install npm 1.0.x
 
-## Fix pow script to use rvm ruby
-    edit ~/Library/Application\ Support/Pow/Current/bin/pow
-    #!/usr/bin/ruby ==> #!/usr/bin/env ruby
+Pow's library dependencies are managed with [npm](https://github.com/isaacs/npm), the Node package manager. Pow requires npm 1.0 or higher. The easiest way to install npm is by using its installation script:
 
-## Start up Redis
-    sudo redis-server
+    $ curl http://npmjs.org/install.sh | sh
 
-## Startup Pow
-    launchctl unload "$HOME/Library/LaunchAgents/cx.pow.powd.plist" 
-    launchctl load "$HOME/Library/LaunchAgents/cx.pow.powd.plist" 
+Of course, if you're the tinfoil-hat type, you'll want to go through one of the more laborious installation procedures outlined in the [npm readme](https://github.com/isaacs/npm#readme).
 
-## Bring up Resque in browser
-    open http://resque.dev
+### 3. Check out the Pow source
 
-*(Originally written by [@qbal](https://github.com/qbal) on [#31](https://github.com/37signals/pow/issues/31))*
+Using git, check out a fresh copy of the Pow source code:
+
+    $ git clone https://github.com/37signals/pow.git
+    $ cd pow
+
+This will give you the bleeding-edge development version of Pow. You can check out a release tag if you aren't up for the ride. For example, to check out version 0.3.0:
+
+    $ git checkout v0.3.0
+
+### 4. Install library dependencies and configuration files
+
+From your Pow checkout, run this command:
+
+    $ npm -g install
+
+Pow's dependencies will be installed into your system `node_modules` directory. Then the [Pow installer](http://pow.cx/docs/installer.html) will invoked to generate and install local and system configuration files.
+
+### 5. Start Pow
+
+    $ npm -g run-script pow start
+
+This will boot Pow using [launchd](http://developer.apple.com/library/mac/#documentation/Darwin/Reference/ManPages/man8/launchd.8.html). (Note that after the configuration files are installed in step 4, Pow will automatically start the next time you log in.)
