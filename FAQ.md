@@ -35,3 +35,7 @@ Install via [npm](http://npmjs.org/) (you'll need version 1.0 or higher):
 
     $ cd pow
     $ npm install --global
+
+## Can Pow run Legacy PHP or CGI apps?
+
+Yes, if Rack support is configured using the [rack-legacy](https://github.com/eric1234/rack-legacy) gem.  Instructions can be found in [this blog post](http://stuff-things.net/2011/05/16/legacy-development-with-pow/).
