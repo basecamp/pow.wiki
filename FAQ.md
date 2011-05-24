@@ -14,6 +14,8 @@ However there are some attempts to get Pow running on Linux. The dns resolver an
 
 Related issues: [#101](https://github.com/37signals/pow/issues/101), [#118](https://github.com/37signals/pow/issues/118)
 
+Check this fork: https://github.com/ysbaddaden/pow
+
 ### Are 32-bit machines compatible?
 
 Yes, but the installer only includes a node binary only for 64-bit machines. You'll need to install Pow from source.
