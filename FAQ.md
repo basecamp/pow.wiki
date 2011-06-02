@@ -21,11 +21,13 @@ Check this fork: https://github.com/ysbaddaden/pow
 Yes, but the installer only includes a node binary only for 64-bit machines. You'll need to install Pow from source.
 
 ### How can I run a Rails 2.3.x app without a config.ru?
+[[https://github.com/37signals/pow/issues/98]]
 
 Add this:
-
+`````
     require File.dirname(__FILE__) + '/config/environment'
     run ActionController::Dispatcher.new
+`````
 
 ### How do I install from source?
 
@@ -41,19 +43,3 @@ Install via [npm](http://npmjs.org/) (you'll need version 1.0 or higher):
 ## Can Pow run Legacy PHP or CGI apps?
 
 Yes, if Rack support is configured using the [rack-legacy](https://github.com/eric1234/rack-legacy) gem.  Instructions can be found in [this blog post](http://stuff-things.net/2011/05/16/legacy-development-with-pow/).
-
-## Simple config.ru to run your app
-[[https://github.com/37signals/pow/issues/98]]
-
-
-`````
-
-# Rack Dispatcher
-
-# Require your environment file to bootstrap Rails
-require File.dirname(__FILE__) + '/config/environment'
-
-# Dispatch the request
-run ActionController::Dispatcher.new
-
-`````
