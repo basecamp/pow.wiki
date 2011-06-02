@@ -24,10 +24,9 @@ Yes, but the installer only includes a node binary only for 64-bit machines. You
 [[https://github.com/37signals/pow/issues/98]]
 
 Add this:
-`````
+
     require File.dirname(__FILE__) + '/config/environment'
     run ActionController::Dispatcher.new
-`````
 
 ### How do I install from source?
 
