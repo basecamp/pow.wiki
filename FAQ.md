@@ -44,7 +44,10 @@ Yes, if Rack support is configured using the [rack-legacy](https://github.com/er
 
 ## no config.ru
 [[https://github.com/37signals/pow/issues/98]]
-````
+
+
+`````
+
 # Rack Dispatcher
 
 # Require your environment file to bootstrap Rails
@@ -52,4 +55,5 @@ require File.dirname(__FILE__) + '/config/environment'
 
 # Dispatch the request
 run ActionController::Dispatcher.new
-````
+
+`````
