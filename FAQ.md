@@ -21,7 +21,7 @@ Check this fork: https://github.com/ysbaddaden/pow
 Yes, but the installer only includes a node binary only for 64-bit machines. You'll need to install Pow from source.
 
 ### How can I run a Rails 2.3.x app without a config.ru?
-[[https://github.com/37signals/pow/issues/98]]
+[#98](https://github.com/37signals/pow/issues/98)
 
 Add this:
 
