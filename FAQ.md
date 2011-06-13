@@ -39,6 +39,12 @@ Install via [npm](http://npmjs.org/) (you'll need version 1.0 or higher):
     $ cd pow
     $ npm install --global
 
-## Can Pow run Legacy PHP or CGI apps?
+### Can Pow run Legacy PHP or CGI apps?
 
 Yes, if Rack support is configured using the [rack-legacy](https://github.com/eric1234/rack-legacy) gem.  Instructions can be found in [this blog post](http://stuff-things.net/2011/05/16/legacy-development-with-pow/).
+
+### Can I run my app in different rails environments through Pow?
+
+Pow is intended for development use only, but if you just want to test how your app behaves with the settings for your different environments (e.g. production), you can run the following from your app directory.
+
+    echo export RAILS_ENV=production > .powenv && touch tmp/restart.txt
