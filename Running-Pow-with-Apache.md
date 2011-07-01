@@ -24,7 +24,7 @@ You'll need to drop the file in [this gist](https://gist.github.com/1058580) int
 
 Here it is as a one-liner
 
-    sudo curl https://gist.github.com/raw/1058580/4f0a965871a8785118ec9ffd0c9a536f6c9e201b/zzz_pow.conf >> /etc/apache/other/zzz_pow.conf
+    sudo curl https://gist.github.com/raw/1058580/zzz_pow.conf >> /etc/apache/other/zzz_pow.conf
 
 This sets up apache to act as a reverse proxy to pow. It goes directly at pow's default listen port, not the firewall port we configured in the previous step. The file name zzz_pow.conf to ensure that apache picks up the vhost for pow last, allowing you to put vhosts for other apps in front of it.
 
