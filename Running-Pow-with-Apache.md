@@ -1,6 +1,14 @@
 If you want to run pow alongside the MacOS X built-in apache this page will instruct you on how to setup pow so that it doesn't takeover port 80 and instead apache will reverse proxy requests to pow.
 
-## Installation Instructions
+## For the Impatient
+
+    $ curl get.pow.cx/uninstall.sh | sh #if you have pow installed
+    $ echo 'export POW_DST_PORT=88' >> ~/.powconfig
+    $ curl get.pow.cx | sh
+    $ sudo curl https://raw.github.com/gist/1058580/zzz_pow.conf -o /etc/apache/other/zzz_pow.conf
+    $ sudo apachectl restart
+
+## Full Installation Instructions
 
 ### 1. Before installing
 
@@ -10,7 +18,7 @@ Before you install pow, add the following line to your ~/.powconfig
 
 Here it is as a one-liner
 
-    echo 'export POW_DST_PORT=88' >> ~/.powconfig
+    $ echo 'export POW_DST_PORT=88' >> ~/.powconfig
 
 This will cause pow's firewall run to redirect all traffic from port 88 instead of port 80. You can pick any port you like for this if you use 88 for something else. It doesn't effect the remainder of these instructions. If you have already installed pow, you will need to [uninstall it](http://pow.cx/manual.html#section_1.2) before you you continue.
 
@@ -24,7 +32,7 @@ You'll need to drop the file in [this gist](https://gist.github.com/1058580) int
 
 Here it is as a one-liner
 
-    sudo curl https://gist.github.com/raw/1058580/zzz_pow.conf >> /etc/apache/other/zzz_pow.conf
+    $ sudo curl https://raw.github.com/gist/1058580/zzz_pow.conf -o /etc/apache/other/zzz_pow.conf
 
 This sets up apache to act as a reverse proxy to pow. It goes directly at pow's default listen port, not the firewall port we configured in the previous step. The file name zzz_pow.conf to ensure that apache picks up the vhost for pow last, allowing you to put vhosts for other apps in front of it.
 
@@ -33,11 +41,11 @@ You'll need to turn on "Websharing Sharing" in the MacOS X system preferences if
 
 If Apache is already running, you can restart by either turning Web Sharing off and then back on, or you use this on the command line
 
-    sudo apachectl restart
+    $ sudo apachectl restart
 
 ## After Installation
 
-### Leveraging POW's DNS for other apps
+### Leveraging pow's DNS for other apps
 If you now configure your vhosts for the apps you want to run in apache with *.dev hostnames, pow will provide the DNS resolution for you, which means you get to keep the benefit of not mucking with your hosts file. For example, if you have a php app, you can setup it's vhost entry to use 
 
 ### Using ssl with pow
