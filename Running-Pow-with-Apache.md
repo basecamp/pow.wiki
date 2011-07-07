@@ -5,7 +5,7 @@ If you want to run pow alongside the MacOS X built-in apache this page will inst
     $ curl get.pow.cx/uninstall.sh | sh #if you have pow installed
     $ echo 'export POW_DST_PORT=88' >> ~/.powconfig
     $ curl get.pow.cx | sh
-    $ sudo curl https://raw.github.com/gist/1058580/zzz_pow.conf -o /etc/apache/other/zzz_pow.conf
+    $ sudo curl https://raw.github.com/gist/1058580/zzz_pow.conf -o /etc/apache2/other/zzz_pow.conf
     $ sudo apachectl restart
 
 ## Full Installation Instructions
@@ -28,11 +28,11 @@ If you need those instructions, you can find them here: [[Installation]]
 ### 3. Configure Apache
 You'll need to drop the file in [this gist](https://gist.github.com/1058580) into
 
-    /etc/apache/other/zzz_pow.conf
+    /etc/apache2/other/zzz_pow.conf
 
 Here it is as a one-liner
 
-    $ sudo curl https://raw.github.com/gist/1058580/zzz_pow.conf -o /etc/apache/other/zzz_pow.conf
+    $ sudo curl https://raw.github.com/gist/1058580/zzz_pow.conf -o /etc/apache2/other/zzz_pow.conf
 
 This sets up apache to act as a reverse proxy to pow. It goes directly at pow's default listen port, not the firewall port we configured in the previous step. The file name zzz_pow.conf to ensure that apache picks up the vhost for pow last, allowing you to put vhosts for other apps in front of it.
 
