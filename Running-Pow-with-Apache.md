@@ -55,3 +55,12 @@ This setup can be extended to allow using ssl with pow. You simply need to confi
 
 #### Apache is servicing a request that I expect to be passed to pow
 Make sure that you don't have another virtual host that is configured with the same name
+
+#### Pow is servicing a request that I expect to be passed to Apache
+Make sure that you have another (default) virtual host configured.  For example, something like this:
+
+    /etc/apache2/other/aaa_default.conf
+
+    <VirtualHost *:80>
+      #no need for settings, use apache defaults.
+    </VirtualHost>
