@@ -73,4 +73,4 @@ You could put it into your httpd.conf or uncomment the vhosts extra line in it:
 
     Include /private/etc/apache2/extra/httpd-vhosts.conf
 
-I suggest you comment our the sample vhosts specified in that file.
+I suggest you comment out the sample vhosts specified in that file.
