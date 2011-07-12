@@ -64,3 +64,13 @@ Make sure that you have another (default) virtual host configured.  For example,
     <VirtualHost *:80>
       #no need for settings, use apache defaults.
     </VirtualHost>
+
+You also need to ensure VirtualHost's are enabled, that is this line needs to be in your config somewhere
+
+    NameVirtualHost *:80
+
+You could put it into your httpd.conf or uncomment the vhosts extra line in it:
+
+    Include /private/etc/apache2/extra/httpd-vhosts.conf
+
+I suggest you comment our the sample vhosts specified in that file.
