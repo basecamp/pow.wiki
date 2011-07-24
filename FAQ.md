@@ -52,3 +52,12 @@ Pow and Apache can be configured to run side-by-side. You can find instructions 
 Pow is intended for development use only, but if you just want to test how your app behaves with the settings for your different environments (e.g. production), you can run the following from your app directory.
 
     echo export RAILS_ENV=production > .powenv && touch tmp/restart.txt
+
+
+### Can I use pow with a system-wide (/usr/local/rvm) RVM install?
+
+Yes!
+
+    echo 'export POW_RVM_PATH=/usr/local/rvm/scripts/rvm' >> ~/.powconfig
+
+Then restart POW by killing it in the Activity Monitor or in the Terminal.
