@@ -63,7 +63,17 @@ Your config.ru should start with something like...
 
 ## RVM
 
+### Incorrect ruby or gemset is being used
+
 Create a `.rvmrc` at your project root. See [rvmrc docs](http://beginrescueend.com/workflow/rvmrc/).
+
+### System-wide RVM install
+
+If you have a system-wide (/usr/local/rvm) RVM install, do this:
+
+    echo "export POW_RVM_PATH=/usr/local/rvm/scripts/rvm" >> ~/.powconfig
+
+Then restart POW by killing it in the Activity Monitor or in Terminal.
 
 ## Application Errors
 
