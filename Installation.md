@@ -1,6 +1,6 @@
 ## Installing from official packages (recommended)
 
-The recommended way to install Pow is from the official release packages. Open a terminal and run this command:
+The recommended way to install Pow is from the latest official release package. Open a terminal and run this command:
 
     $ curl get.pow.cx | sh
 
@@ -44,6 +44,6 @@ From your Pow checkout, run this command:
 
     $ npm -g install
 
-Pow's dependencies will be installed into your system `node_modules` directory. Then the [Pow installer](http://pow.cx/docs/installer.html) will invoked to generate and install local and system configuration files.
+This installs Pow's dependencies into your system `node_modules` directory. It also invokes the [Pow installer](http://pow.cx/docs/installer.html) which generates and installs local and system configuration files.
 
-After running `npm install`, Pow will be started with [launchd](http://developer.apple.com/library/mac/#documentation/Darwin/Reference/ManPages/man8/launchd.8.html), and will automatically start the next time you log in.
+After running `npm -g install`, Pow will be started with [launchd](http://developer.apple.com/library/mac/#documentation/Darwin/Reference/ManPages/man8/launchd.8.html) and will automatically start the next time you log in.
