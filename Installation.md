@@ -46,4 +46,9 @@ From your Pow checkout, run this command:
 
 This installs Pow's dependencies into your system `node_modules` directory. It also invokes the [Pow installer](http://pow.cx/docs/installer.html) which generates and installs local and system configuration files.
 
-After running `npm -g install`, Pow will be started with [launchd](http://developer.apple.com/library/mac/#documentation/Darwin/Reference/ManPages/man8/launchd.8.html) and will automatically start the next time you log in.
+After running `npm -g install`, Pow will be started with [launchd](http://developer.apple.com/library/mac/#documentation/Darwin/Reference/ManPages/man8/launchd.8.html) and will automatically start the _next time you log in_.
+
+If you're impatient, you can run:
+
+    $ launchctl load -Fw "$HOME/Library/LaunchAgents/cx.pow.powd.plist"
+
