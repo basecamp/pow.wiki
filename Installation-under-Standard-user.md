@@ -18,7 +18,7 @@ Follow [[Installation]] instructions.
 
 Copy the Launch Agent `cx.pow.powd.plist` into `johny`'s `Library` and change owner of that file so `johny` would be able to use it. That `.plist` file points to the place where pow is `/usr/local/lib/node_modules/pow/bin/pow`, so it is using an absolute path.
 
-    admin$ sudo cp ~/LibraryLaunchAgents/cx.pow.powd.plist /Users/johny/Library/LaunchAgents/
+    admin$ sudo cp ~/Library/LaunchAgents/cx.pow.powd.plist /Users/johny/Library/LaunchAgents/
     admin$ sudo chown johny /Users/johny/Library/LaunchAgents/cx.pow.powd.plist
 
 Stop pow server
