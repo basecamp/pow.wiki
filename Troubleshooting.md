@@ -69,9 +69,11 @@ Create a `.rvmrc` at your project root. See [rvmrc docs](http://beginrescueend.c
 
 ### System-wide RVM install
 
-If you have a system-wide (/usr/local/rvm) RVM install, do this:
+If you have a system-wide RVM install and are getting the error <code>LoadError: no such file to load -- bundler/setup</code>, run <code>rvm info</code> to find out where rvm is installed on your machine, then do this:
 
     echo "export POW_RVM_PATH=/usr/local/rvm/scripts/rvm" >> ~/.powconfig
+
+Where <code>/usr/local/rvm/</code> is the location of your rvm installation.
 
 Then restart POW by killing it in the Activity Monitor or in Terminal.
 
