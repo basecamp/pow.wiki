@@ -77,9 +77,16 @@ Where <code>/usr/local/rvm/</code> is the location of your rvm installation.
 
 Then restart POW by killing it in the Activity Monitor or in Terminal.
 
+### RVM and zsh
+
+**Symptom:** `LoadError: no such file to load -- bundler/setup`  
+**Preconditions:** A default Ruby version has been selected using RVM. Your application doesn't have a `.rvmrc` file.  
+**Solution:** Move the line that loads RVM from `~./zshrc` to `~/.zshenv` and restart `pow` by killing the process.  
+**Explanation:** `.zshrc` is only loaded for interactive sessions, so RVM is not available, so Pow uses system Ruby instead of default Ruby.
+
 ## Application Errors
 
-Try using a different Rack server to see if the issue is isolated to Pow.
+Try using a different Rack server to see** if th************e **issue is isolated to Pow.
 
     cd path/to/your/app
     rackup -p 3000
