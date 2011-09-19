@@ -1,4 +1,4 @@
-Welcome to the pow wiki!
+This is the community-edited Pow wiki. For official documentation, see the [Pow User's Manual](http://pow.cx/manual).
 
 ### Main
 * [[Installation]]
