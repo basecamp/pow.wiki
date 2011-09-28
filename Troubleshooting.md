@@ -30,9 +30,13 @@ Verify the resolver is registered with `scutil --dns`.
 
 If you set `export POW_DOMAINS=dev,local` in your `~/.powconfig`, you'll need to rerun the installer to recreate the necessary resolver files.
 
-### Can't access hosts while offline
+### Can't access hosts while offline on OS X
 
-Create an [Ad-Hoc Wifi Network](http://docs.info.apple.com/article.html?path=Mac/10.5/en/8339.html).
+This is due to a bug in the OS X resolver system.
+
+As a workaround, you can [create an Ad-Hoc Wifi Network](http://docs.info.apple.com/article.html?path=Mac/10.5/en/8339.html) or add the hosts to your `/etc/hosts` file (perhaps [with powder](https://github.com/Rodreegez/powder/pull/41)).
+
+[See the discussion about this issue.](https://github.com/37signals/pow/issues/104)
 
 ## Bundler
 
