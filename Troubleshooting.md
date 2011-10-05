@@ -97,3 +97,9 @@ Try using a different Rack server to see if the issue is isolated to Pow.
 
 Verify that `rackup` boots and is accessible over `localhost:3000`.
 
+##Installing resque (per pow demo)
+
+**config.ru:** Ensure that the config file has the appropriate requires for bundler/setup and rubygems.
+
+    require 'rubygems'
+    require 'bundler/setup'
