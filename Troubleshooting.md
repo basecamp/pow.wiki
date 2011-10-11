@@ -38,6 +38,17 @@ As a workaround, you can [create an Ad-Hoc Wifi Network](http://docs.info.apple.
 
 [See the discussion about this issue.](https://github.com/37signals/pow/issues/104)
 
+###Application Not Found even when symlink exists
+
+uninstall pow
+```bash
+rm -rf ~/.pow
+```
+
+install pow
+
+[See the discussion about this issue.](https://github.com/37signals/pow/issues/145#issuecomment-1793879)
+
 ## Bundler
 
     SystemExit: exit
