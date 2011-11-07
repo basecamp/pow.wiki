@@ -99,6 +99,13 @@ Then restart POW by killing it in the Activity Monitor or in Terminal.
 **Solution:** Move the line that loads RVM from `~./zshrc` to `~/.zshenv` and restart `pow` by killing the process.  
 **Explanation:** `.zshrc` is only loaded for interactive sessions, so RVM is not available, so Pow uses system Ruby instead of default Ruby.
 
+### ZSH setup issues
+
+If rbenv can't find the right version (it's using the system ruby by default), drop the following into `~/.powconfig`:
+
+    export HOME=/Users/[YOUR USERNAME]
+    export PATH="$HOME/.rbenv/shims:/usr/local/bin:$PATH"
+
 ## Application Errors
 
 Try using a different Rack server to see if the issue is isolated to Pow.
