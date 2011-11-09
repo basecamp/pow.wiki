@@ -104,7 +104,7 @@ Then restart POW by killing it in the Activity Monitor or in Terminal.
 If rbenv can't find the right version (it's using the system ruby by default), drop the following into `~/.powconfig`:
 
     export HOME=/Users/[YOUR USERNAME]
-    export PATH="$HOME/.rbenv/shims:/usr/local/bin:$PATH"
+    export PATH="$HOME/.rbenv/shims:$HOME/.rbenv/bin:/usr/local/bin:$PATH"
 
 ## Application Errors
 
