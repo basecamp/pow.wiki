@@ -42,13 +42,12 @@ This will give you the bleeding-edge development version of Pow. You can check o
 
 From your Pow checkout, run this command:
 
-    $ npm -g install
+    $ npm install
+    $ cake install
+    $ cake start
 
-This installs Pow's dependencies into your system `node_modules` directory. It also invokes the [Pow installer](http://pow.cx/docs/installer.html) which generates and installs local and system configuration files.
+This installs Pow's dependencies the repositories' `node_modules` directory. It also invokes the [Pow installer](http://pow.cx/docs/installer.html) which generates and installs local and system configuration files.
 
-After running `npm -g install`, Pow will be started with [launchd](http://developer.apple.com/library/mac/#documentation/Darwin/Reference/ManPages/man8/launchd.8.html) and will automatically start the _next time you log in_.
-
-If you're impatient, you can run:
+If you want Pow to be started with [launchd](http://developer.apple.com/library/mac/#documentation/Darwin/Reference/ManPages/man8/launchd.8.html) everytime you login run:
 
     $ launchctl load -Fw "$HOME/Library/LaunchAgents/cx.pow.powd.plist"
-
