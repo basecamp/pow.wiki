@@ -40,7 +40,7 @@ This will give you the bleeding-edge development version of Pow. You can check o
 
 ### 4. Install library dependencies and configuration files
 
-From your Pow checkout, run this command:
+From your Pow checkout, run these commands:
 
     $ npm install
     $ cake install
