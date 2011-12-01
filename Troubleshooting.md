@@ -99,6 +99,15 @@ Then restart POW by killing it in the Activity Monitor or in Terminal.
 **Solution:** Move the line that loads RVM from `~./zshrc` to `~/.zshenv` and restart `pow` by killing the process.  
 **Explanation:** `.zshrc` is only loaded for interactive sessions, so RVM is not available, so Pow uses system Ruby instead of default Ruby.
 
+## rbenv
+
+**Symptom:** `LoadError: no such file to load -- bundler/setup`  
+**Solution:** Add this to your ~/.powconfig (changing the username of course):
+
+    export PATH="/Users/username/.rbenv/shims:/Users/username/.rbenv/bin:$PATH"
+
+Source: https://github.com/37signals/pow/issues/202#issuecomment-2640707
+
 ## ZSH setup issues
 
 If rbenv can't find the right version (it's using the system ruby by default), drop the following into `~/.powconfig`:
