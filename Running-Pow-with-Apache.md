@@ -74,3 +74,9 @@ You could put it into your httpd.conf or uncomment the vhosts extra line in it:
     Include /private/etc/apache2/extra/httpd-vhosts.conf
 
 I suggest you comment out the sample vhosts specified in that file.
+
+#### I still get a 404 error in Apache after doing all this
+Please make sure that in your httpd.conf you include your vhosts and other config files in the right order.
+
+    Include /private/etc/apache2/extra/httpd-vhosts.conf
+    Include /private/etc/apache2/other/*.conf
