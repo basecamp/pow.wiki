@@ -20,7 +20,7 @@ Here it is as a one-liner
 
     $ echo 'export POW_DST_PORT=88' >> ~/.powconfig
 
-This will cause pow's firewall run to redirect all traffic from port 88 instead of port 80. You can pick any port you like for this if you use 88 for something else. It doesn't effect the remainder of these instructions. If you have already installed pow, you will need to [uninstall it](http://pow.cx/manual.html#section_1.2) before you you continue.
+This will cause pow's firewall run to redirect all traffic from port 88 instead of port 80. You can pick any port you like for this if you use 88 for something else. It doesn't affect the remainder of these instructions. If you have already installed pow, you will need to [uninstall it](http://pow.cx/manual.html#section_1.2) before you you continue.
 
 ### 2. Install pow as normal
 If you need those instructions, you can find them here: [[Installation]]
