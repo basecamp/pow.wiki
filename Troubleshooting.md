@@ -82,6 +82,8 @@ Your config.ru should start with something like...
 
 Create a `.rvmrc` at your project root. See [rvmrc docs](http://beginrescueend.com/workflow/rvmrc/).
 
+Another possibility is that you upgraded RVM to a newer version that (for some reason unknown to this writer) causes the wrong gems to be picked up. The workaround solution is then to downgrade RVM again with `rvm get 1.9.2` or similar. (In this writer's case, 1.11.3 broke and 1.9.2 worked).
+
 ### System-wide RVM install
 
 If you have a system-wide RVM install and are getting the error <code>LoadError: no such file to load -- bundler/setup</code>, run <code>rvm info</code> to find out where rvm is installed on your machine, then do this:
