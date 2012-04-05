@@ -80,3 +80,6 @@ Please make sure that in your httpd.conf you include your vhosts and other confi
 
     Include /private/etc/apache2/extra/httpd-vhosts.conf
     Include /private/etc/apache2/other/*.conf
+
+#### !!! Couldn't resolve configured domains (local,dev)
+See: https://github.com/37signals/pow/issues/172 and comment by altovideo
