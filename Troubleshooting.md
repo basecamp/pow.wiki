@@ -132,3 +132,18 @@ Verify that `rackup` boots and is accessible over `localhost:3000`.
 
     require 'rubygems'
     require 'bundler/setup'
+
+## Doesn't start, can't connect to host.
+
+There is [some issue](https://github.com/37signals/pow/issues/143) where it seems Pow won't start correctly when installed in iTerm2.
+
+The writer only got it working again by installing outside of tmux in Terminal.app.
+
+By "won't start correctly", I mean:
+
+* curl said "couldn't connect to host"
+* `ps aux | grep Pow` didn't list it
+* reinstalling in iTerm or tmux in Terminal said
+
+      *** Performing self-test...
+      !!! Couldn't find a running Pow server on port 20559
