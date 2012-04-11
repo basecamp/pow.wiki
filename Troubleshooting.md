@@ -135,7 +135,7 @@ Verify that `rackup` boots and is accessible over `localhost:3000`.
 
 ## Doesn't start, can't connect to host.
 
-There is [some issue](https://github.com/37signals/pow/issues/143) where it seems Pow won't start correctly when installed in iTerm2.
+There is [some issue](https://github.com/37signals/pow/issues/143) where it seems Pow won't start correctly when installed in iTerm2 or perhaps in tmux.
 
 The writer only got it working again by installing outside of tmux in Terminal.app.
 
