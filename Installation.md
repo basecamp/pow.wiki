@@ -23,7 +23,7 @@ You can also check out the [Node source](https://github.com/joyent/node) and ins
 
 Pow's library dependencies are managed with [npm](https://github.com/isaacs/npm), the Node package manager. Pow requires npm 1.0 or higher. The easiest way to install npm is by using its installation script:
 
-    $ curl http://npmjs.org/install.sh | sh
+    $ curl https://npmjs.org/install.sh | sh
 
 Of course, if you're the tinfoil-hat type, you'll want to go through one of the more laborious installation procedures outlined in the [npm readme](https://github.com/isaacs/npm#readme).
 
