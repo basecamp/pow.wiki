@@ -18,7 +18,7 @@ Before you install pow, add the following line to your ~/.powconfig
 
 Here it is as a one-liner
 
-    $ echo 'export POW_DST_PORT=88' >> ~/.powconfig
+    $ echo 'export POW_DST_PORT=88' >> ~/.powconfig; source ~/.powconfig
 
 This will cause pow's firewall run to redirect all traffic from port 88 instead of port 80. You can pick any port you like for this if you use 88 for something else. It doesn't affect the remainder of these instructions. If you have already installed pow, you will need to [uninstall it](http://pow.cx/manual.html#section_1.2) before you you continue.
 
