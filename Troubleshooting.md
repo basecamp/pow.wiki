@@ -82,6 +82,13 @@ Your config.ru should start with something like...
 
 Create a `.rvmrc` at your project root. See [rvmrc docs](http://beginrescueend.com/workflow/rvmrc/).
 
+This worked for me in rvm 1.18.0 (stable).  
+In the terminal do this.
+
+   `cd /my/rails/rack/app/root/`  
+   `rvm rvmrc create`  
+   `rvm rvmrc trust`  
+
 Another possibility is that you upgraded RVM to a newer version that (for some reason unknown to this writer) causes the wrong gems to be picked up. The workaround solution is then to downgrade RVM again with `rvm get 1.9.2` or similar. (In this writer's case, 1.11.3 broke and 1.9.2 worked).
 
 ### System-wide RVM install
