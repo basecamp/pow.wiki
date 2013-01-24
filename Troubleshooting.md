@@ -85,6 +85,7 @@ Create a `.rvmrc` at your project root. See [rvmrc docs](http://beginrescueend.c
 This worked for me in rvm 1.18.0 (stable).  
 In the terminal do this.
 
+   `rvm use ruby-whatever `  
    `cd /my/rails/rack/app/root/`  
    `rvm rvmrc create`  
    `rvm rvmrc trust`  
