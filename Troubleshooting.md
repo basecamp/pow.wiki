@@ -80,7 +80,7 @@ Your config.ru should start with something like...
 
 ### Incorrect ruby or gemset is being used
 
-Create a `.rvmrc` at your project root. See [rvmrc docs](http://beginrescueend.com/workflow/rvmrc/).
+Create a `.rvmrc` at your project root. See [rvmrc docs](https://rvm.io/workflow/rvmrc/).
 
 This worked for me in rvm 1.18.0 (stable).  
 In the terminal do this.
