@@ -116,6 +116,10 @@ Then restart POW by killing it in the Activity Monitor or in Terminal.
 
     export PATH="/Users/username/.rbenv/shims:/Users/username/.rbenv/bin:$PATH"
 
+or if you installed rbenv through Brew:
+
+    export PATH="/usr/local/opt/rbenv/shims://usr/local/opt/rbenv/bin:$PATH"
+
 Source: https://github.com/37signals/pow/issues/202#issuecomment-2640707
 
 ## ZSH setup issues
