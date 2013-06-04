@@ -114,7 +114,7 @@ Then restart POW by killing it in the Activity Monitor or in Terminal.
 **Symptom:** `LoadError: no such file to load -- bundler/setup`  
 **Solution:** Add this to your ~/.powconfig (changing the username of course):
 
-    export PATH="/Users/username/.rbenv/shims:/Users/username/.rbenv/bin:$PATH"
+    export PATH="$HOME/.rbenv/shims:$HOME/.rbenv/bin:$PATH"
 
 or if you installed rbenv through Brew:
 
