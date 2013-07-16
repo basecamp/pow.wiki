@@ -109,6 +109,15 @@ Then restart POW by killing it in the Activity Monitor or in Terminal.
 **Solution:** Move the line that loads RVM from `~/.zshrc` to `~/.zshenv` and restart `pow` by killing the process.  
 **Explanation:** `.zshrc` is only loaded for interactive sessions, so RVM is not available, so Pow uses system Ruby instead of default Ruby.
 
+### RVM and Gemfile
+
+If you specify your Ruby version and gemset in a Gemfile (rather than `.rvmrc`), you'll need to modify your `.powrc` file like so:
+
+	if [ -f "$rvm_path/scripts/rvm" ]; then
+	  source "$rvm_path/scripts/rvm"
+	  rvm use .
+	fi
+
 ## rbenv
 
 **Symptom:** `LoadError: no such file to load -- bundler/setup`  
