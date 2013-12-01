@@ -121,6 +121,7 @@ If you specify your Ruby version and gemset in a Gemfile (rather than `.rvmrc`),
 ## rbenv
 
 **Symptom:** `LoadError: no such file to load -- bundler/setup` or `LoadError: cannot load such file -- bundler/setup`
+
 **Solution:** Add this to your ~/.powconfig
 
     export PATH="$HOME/.rbenv/shims:$HOME/.rbenv/bin:$PATH"
