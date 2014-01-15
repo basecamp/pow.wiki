@@ -26,6 +26,10 @@ Verify the resolver is registered with `scutil --dns`.
 
 2. Also, try turning off and on your computer's AirPort.
 
+3. Verify that port forwarding is enabled in the system firewall (OS X Mavericks):
+
+    `sysctl -w net.inet.ip.fw.enable=1`
+
 ### Setting `POW_DOMAIN` or `POW_DOMAINS` isn't working
 
 If you set `export POW_DOMAINS=dev,local` in your `~/.powconfig`, you'll need to rerun the installer to recreate the necessary resolver files.
