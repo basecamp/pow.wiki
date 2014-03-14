@@ -19,15 +19,7 @@ You'll need [Node.js](http://nodejs.org/) 0.6.x to run Pow. A good way to instal
 
 You can also check out the [Node source](https://github.com/joyent/node) and install it yourself.
 
-### 2. Install npm 1.0.x
-
-Pow's library dependencies are managed with [npm](https://github.com/isaacs/npm), the Node package manager. Pow requires npm 1.0 or higher. The easiest way to install npm is by using its installation script:
-
-    $ curl https://npmjs.org/install.sh | sh
-
-Of course, if you're the tinfoil-hat type, you'll want to go through one of the more laborious installation procedures outlined in the [npm readme](https://github.com/isaacs/npm#readme).
-
-### 3. Check out the Pow source
+### 2. Check out the Pow source
 
 Using git, check out a fresh copy of the Pow source code:
 
@@ -38,7 +30,7 @@ This will give you the bleeding-edge development version of Pow. You can check o
 
     $ git checkout v0.3.0
 
-### 4. Install library dependencies and configuration files
+### 3. Install library dependencies and configuration files
 
 From your Pow checkout, run these commands:
 
