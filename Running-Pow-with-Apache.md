@@ -26,6 +26,7 @@ This will cause pow's firewall run to redirect all traffic from port 88 instead 
 If you need those instructions, you can find them here: [[Installation]]
 
 ### 3. Configure Apache
+
 You'll need to drop the file in [this gist](https://gist.github.com/1058580) into
 
     /etc/apache2/other/zzz_pow.conf
@@ -35,6 +36,10 @@ Here it is as a one-liner
     $ sudo curl https://gist.github.com/soupmatt/1058580/raw/zzz_pow.conf -o /etc/apache2/other/zzz_pow.conf
 
 This sets up apache to act as a reverse proxy to pow. It goes directly at pow's default listen port, not the firewall port we configured in the previous step. The file name zzz_pow.conf to ensure that apache picks up the vhost for pow last, allowing you to put vhosts for other apps in front of it.
+
+#### Running XCode CI bots?
+
+Use this config instead if you need Pow and Xcode CI on the same box: https://gist.github.com/qrush/84829fd3abe149559de0
 
 ### 4. Start/Restart Apache
 You'll need to turn on "Websharing Sharing" in the MacOS X system preferences if you haven't already. You can find it in System Preferences -> Sharing -> Web Sharing. NOTE: This will make it so anyone with your machines IP Address can access your apache server. This is the default setting from apple. If you want to change this, you will want to change the IP address that apache binds to in /etc/apache2/httpd.conf.
