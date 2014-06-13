@@ -4,7 +4,7 @@ If you want to run pow alongside the MacOS X built-in apache this page will inst
 
     $ curl get.pow.cx/uninstall.sh | sh #if you have pow installed
     $ echo 'export POW_DST_PORT=88' >> ~/.powconfig
-    $ sudo curl https://gist.github.com/soupmatt/1058580/raw/zzz_pow.conf -o /private/etc/apache2/other/zzz_pow.conf
+    $ sudo curl -L https://gist.github.com/soupmatt/1058580/raw/zzz_pow.conf -o /private/etc/apache2/other/zzz_pow.conf
     $ sudo apachectl restart
     $ curl get.pow.cx | sh
 
