@@ -11,9 +11,9 @@ The [installation script](http://get.pow.cx/) downloads the latest release of Po
 
 You can also install Pow from source, but it's a more complicated process. This is a good option if you want to contribute to Pow. It's also suitable for anyone averse to running shell scripts from the internet. Finally, it's necessary if you're using a 32-bit Mac.
 
-### 1. Install Node.js 0.6.x
+### 1. Install Node.js 0.8.x
 
-You'll need [Node.js](http://nodejs.org/) 0.6.x to run Pow. A good way to install Node on OS X is via the [Homebrew](http://mxcl.github.com/homebrew/) package manager. With Homebrew, just run:
+You'll need [Node.js](http://nodejs.org/) 0.8.x to run Pow. A good way to install Node on OS X is via the [Homebrew](http://mxcl.github.com/homebrew/) package manager. With Homebrew, just run:
 
     $ brew install node
 
