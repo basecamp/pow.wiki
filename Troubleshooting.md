@@ -106,6 +106,14 @@ Where <code>/usr/local/rvm/</code> is the location of your rvm installation.
 
 Then restart POW by killing it in the Activity Monitor or in Terminal.
 
+### RVM and Fish
+
+"LoadError: cannot load such file -- bundler/setup"
+
+Fix:
+
+    rvm env > ~/.powconfig
+
 ### RVM and zsh
 
 **Symptom:** `LoadError: no such file to load -- bundler/setup`  
