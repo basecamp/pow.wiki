@@ -176,7 +176,7 @@ The writer only got it working again by installing outside of tmux in Terminal.a
 By "won't start correctly", I mean:
 
 * curl said "couldn't connect to host"
-* `ps aux | grep Pow` didn't list it
+* `ps aux | grep pow` didn't list it
 * reinstalling in iTerm or tmux in Terminal said
 
       *** Performing self-test...
