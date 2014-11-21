@@ -30,7 +30,7 @@ Verify the resolver is registered with `scutil --dns`.
 
     `sysctl -w net.inet.ip.fw.enable=1`
 
-### `Couldn't resolve configured domains`
+### Installation failed with `Couldn't resolve configured domains`
 
 Make sure you've tried steps 1 through 3 above. If those aren't working, try restarting your computer. It helps!
 
