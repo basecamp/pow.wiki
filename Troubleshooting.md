@@ -152,6 +152,8 @@ or if you installed rbenv through Brew and don't have a ~/.rbenv:
 
 Source: https://github.com/37signals/pow/issues/202#issuecomment-2640707
 
+You may also have to remove `.ruby-version` from your home directory, see issue [#363](https://github.com/basecamp/pow/issues/363).
+
 ## ZSH setup issues
 
 If rbenv can't find the right version (it's using the system ruby by default), drop the following into `~/.powconfig`:
