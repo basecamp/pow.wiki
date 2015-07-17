@@ -28,7 +28,7 @@ Using git, check out a fresh copy of the Pow source code:
 
 This will give you the bleeding-edge development version of Pow. You can check out a release tag if you aren't up for the ride. For example, to check out version 0.3.0:
 
-    $ git checkout v0.3.0
+    $ git checkout v0.5.0
 
 ### 3. Install library dependencies and configuration files
 
