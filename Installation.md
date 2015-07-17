@@ -34,7 +34,7 @@ This will give you the bleeding-edge development version of Pow. You can check o
 
 From your Pow checkout, run these commands:
 
-    $ npm --global install
+    $ npm install -g
     $ cake install
     $ cake start
 
