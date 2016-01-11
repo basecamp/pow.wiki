@@ -36,8 +36,8 @@ Verify the resolver is registered with `scutil --dns`.
 
 ### Firewall
 
-    `$ curl project.dev`
-    `curl: (7) Failed to connect to project.dev port 80: Connection refused`
+    $ curl project.dev
+    curl: (7) Failed to connect to project.dev port 80: Connection refused
 
 This should help: https://github.com/basecamp/pow/issues/452
 
