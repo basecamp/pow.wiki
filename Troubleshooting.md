@@ -34,6 +34,13 @@ Verify the resolver is registered with `scutil --dns`.
 
     `sudo pfctl -f /etc/pf.conf; sudo pfctl -e`
 
+### Firewall
+
+    `$ curl project.dev`
+    `curl: (7) Failed to connect to project.dev port 80: Connection refused`
+
+This should help: https://github.com/basecamp/pow/issues/452
+
 ### Installation failed with `Couldn't resolve configured domains`
 
 Make sure you've tried steps 1 through 3 above. If those aren't working, try restarting your computer. It helps!
