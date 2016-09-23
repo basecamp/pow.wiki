@@ -60,10 +60,7 @@ As a workaround, you can [create an Ad-Hoc Wifi Network](http://docs.info.apple.
 ###Application Not Found even when symlink exists
 
 1. Uninstall pow
-2. Remove the directory
-```bash
-rm -rf ~/.pow
-```
+2. Remove the directory `rm -rf ~/.pow`
 3. Install pow
 
 [See the discussion about this issue.](https://github.com/37signals/pow/issues/145#issuecomment-1793879)
