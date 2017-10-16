@@ -57,7 +57,7 @@ As a workaround, you can [create an Ad-Hoc Wifi Network](http://docs.info.apple.
 
 [See the discussion about this issue.](https://github.com/37signals/pow/issues/104)
 
-###Application Not Found even when symlink exists
+### Application Not Found even when symlink exists
 
 1. Uninstall pow
 2. Remove the directory `rm -rf ~/.pow`
@@ -174,7 +174,7 @@ Try using a different Rack server to see if the issue is isolated to Pow.
 
 Verify that `rackup` boots and is accessible over `localhost:3000`.
 
-##Installing resque (per pow demo)
+## Installing resque (per pow demo)
 
 **config.ru:** Ensure that the config file has the appropriate requires for bundler/setup and rubygems.
 
