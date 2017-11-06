@@ -80,6 +80,17 @@ Bundler errors will cause you app to exit with a useless backtrace. Run `bundle 
 
 Is usually means that the wrong version of ruby is being used. See the RVM troubleshooting section.
 
+## Bundler::GemNotFound: Could not find SOME-GEM-X.XX.XX in any of the sources
+
+See: https://github.com/basecamp/pow/issues/271#issuecomment-5017954
+
+As per thatothermitch's answer on the thread above: 
+...dumping the rvm environment into the .powenv file from the .rvmrc:
+
+rvm env -- [ruby]@[gemset] > .powenv
+
+https://github.com/basecamp/pow/issues/271#issuecomment-5017954
+
 ## Bundle exec
 
       Pow can’t start your application.
